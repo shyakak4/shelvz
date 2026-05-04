@@ -1,0 +1,1 @@
+# Third-party configs (Prisma, Lucide, etc.)
